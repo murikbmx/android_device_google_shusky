@@ -6,7 +6,7 @@
 #
 
 # Kernel
-TARGET_LINUX_KERNEL_VERSION := 6.1
+TARGET_LINUX_KERNEL_VERSION := 6.18
 TARGET_KERNEL_DEVICE := shusky
 TARGET_KERNEL_DIR := device/google/$(TARGET_KERNEL_DEVICE)-kernels/$(TARGET_LINUX_KERNEL_VERSION)
 # The kernel is the prebuilt zum kernel from device/google/shusky-kernels
